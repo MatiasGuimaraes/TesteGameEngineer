@@ -177,7 +177,7 @@ class NucleoNave {
 
     void tomarDano(int dano) {
         // Evita que a energia fique abaixo de zero.
-        energia = Math.max(0, energia - dano);
+        energia = Math.max(0, Math.min(100, energia - dano));
         System.out.println("[Núcleo] Dano recebido (" + dano + "). Energia: " + energia + "%");
         verificarCriticidade();
     }
