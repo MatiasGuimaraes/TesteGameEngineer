@@ -183,8 +183,7 @@ class NucleoNave {
     }
 
     void reduzirEnergia(int quantidade) {
-        // Usa a mesma proteção quando a energia é reduzida diretamente.
-        energia = Math.max(0, energia - quantidade);
+        energia = Math.max(0, Math.min(100, energia - quantidade));
         System.out.println("[Núcleo] Energia reduzida em " + quantidade + ". Energia: " + energia + "%");
         verificarCriticidade();
     }
